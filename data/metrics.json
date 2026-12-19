@@ -1,0 +1,136 @@
+{
+  "track": {
+    "title": "SIMPO",
+    "bpm": 95.7,
+    "key": "B♭ minor",
+    "duration_s": 193.97,
+    "stems": 16,
+    "format": "48 kHz / 24-bit PCM"
+  },
+  "old": {
+    "label": "Bản cũ — External Master",
+    "lufs_i": -10.192,
+    "tp_4x_dbtp": -0.533,
+    "plr_lu": 9.659,
+    "psr_min_db": 6.694,
+    "near_clip_pct": 1.0483,
+    "corr_lt150": 0.965,
+    "corr_full": 0.874,
+    "sub_dips": 53,
+    "loa_keo_loss_db": -0.051,
+    "phone_loss_db": -5.8,
+    "aac256_tp": -0.121,
+    "opus160_tp": 0.352,
+    "opus160_clips": 401,
+    "mp3_320_tp": -0.338,
+    "mud_pct": 17.27,
+    "air_pct": 0.24,
+    "gates_passed": 1,
+    "gates_total": 8
+  },
+  "new": {
+    "label": "Bản mới — Studio v2.2 Master B",
+    "lufs_i": -11.82,
+    "tp_4x_dbtp": -1.62,
+    "plr_lu": 10.2,
+    "psr_min_db": 7.757,
+    "near_clip_pct": 0.0,
+    "corr_lt150": 0.999,
+    "corr_lt110": 1.0,
+    "corr_full": 0.8826,
+    "sub_dips_body": 0,
+    "loa_keo_loss_db": -0.0,
+    "phone_loss_db": -5.32,
+    "aac256_tp": -1.319,
+    "opus160_tp": -1.014,
+    "opus160_clips": 0,
+    "mp3_320_tp": -1.403,
+    "mud_pct": 16.16,
+    "air_pct": 0.41,
+    "dc_max_abs": 3.495216227142535e-18,
+    "gates_passed": 7,
+    "gates_total": 8
+  },
+  "decision_cards": [
+    {
+      "id": "DC-01",
+      "symptom": "Beat DC offset +5.96e-5; <150 Hz corr=0.9775 (52 dips raw; EXT degraded to 0.965, 53 dips); rumble <30 Hz.",
+      "root_cause": "Unfiltered stereo bounce DC & sub-160 Hz stereo synth/reverb leakage in Beat drops/Outro.",
+      "trade_off_cost": "Law #4 & #6: steep linear-phase HPF pre-rings; mono >180 Hz narrows warmth.",
+      "minimum_move": "Zero-phase 25 Hz 2nd-order HPF + wide-skirt FFT mono-sub 148-178 Hz (30 Hz cosine skirt, >=25 Hz R-PROD-23).",
+      "verification": "|DC| < 1e-10, <110 Hz corr = 1.0000, <150 Hz corr >= 0.999, 0 phase dips <0.90."
+    },
+    {
+      "id": "DC-02",
+      "symptom": "Beat masks vocals in 180-500 Hz & 750-3500 Hz (V1_Punch -7.1 dB, V3_D -8.4 dB vs beat).",
+      "root_cause": "Static stereo beat bounce competing with 3 vocalists in Bark/ERB critical bands.",
+      "trade_off_cost": "Law #3: static Mid cut hollows Intro/Tail/Gaps.",
+      "minimum_move": "Vocal-keyed Mid-only dynamic unmask: 750-3400 Hz max -2.0 dB + 220-420 Hz max -1.2 dB.",
+      "verification": "Intro/Tail untouched; active vocal intelligibility lifts cleanly."
+    },
+    {
+      "id": "DC-03",
+      "symptom": "Narrow beat image (S/M -12.92 dB, corr=0.903) risks flat Verse-to-Chorus lift.",
+      "root_cause": "Static stereo width across Verse, Hook, Bridge, and Outro.",
+      "trade_off_cost": "Law #6: widening <300 Hz hurts mono & loa keo.",
+      "minimum_move": "Raised-cosine Side envelope strictly >350 Hz: Verse 0.96x, Ch1 1.14x, Bridge 1.12x, Outro 1.15x.",
+      "verification": "Full mono corr ~0.87-0.89 (matches EXT 0.874), <150 Hz corr >= 0.999, audible Chorus bloom."
+    },
+    {
+      "id": "DC-04",
+      "symptom": "EXT brickwalled beat+vocals together (near_clip 1.05%, PSR 6.69 dB, mud +2.8%).",
+      "root_cause": "Kick/sub peaks hitting master limiter simultaneously with vocals, causing IMD & pumping.",
+      "trade_off_cost": "Law #1 & #2: Beat-only soft clipping touches top transient spikes; never touch vocals with tanh.",
+      "minimum_move": "Pre-Sum Beat Bus: Master A pure 4x TP limiter (-1.0 dB); Master B 8x beat-only soft-knee tamer (-0.8 dB) + 4x TP limiter (-1.5 dB) before summing 100% linear vocals.",
+      "verification": "0% tanh on vocals; hidden_gr_stages == 0; near_clip 0.000%."
+    },
+    {
+      "id": "DC-05",
+      "symptom": "Buried V3_D (-8.36 dB vs beat) & V1_Punch (-7.13 dB); Chorus beat drop jumps MV-B to +0.01 dB.",
+      "root_cause": "Beat rises to -17.73 dBFS in V3_D without vocal gain riding.",
+      "trade_off_cost": "Law #5: compensating via fast compression damages rap bounce & VN nga/nang tones.",
+      "minimum_move": "Transparent clip-gain rides: D1 +2.8 dB, D2 +1.2 dB, H1 +0.9 dB (+1.0 V1_Punch, -0.9 Ch1), H2 +1.2 dB, UMI +0.7 dB.",
+      "verification": "Tighter MV-Beat pocket across V1/V2/V3 (V3_D lifted >1.5 dB vs raw) while keeping Ch1 lift."
+    },
+    {
+      "id": "DC-06",
+      "symptom": "Heavy 120-500 Hz vocal buildup (H 76.5%, UMI 44.2% mud) + deep 4.8-6.3 kHz notch (UMI -27 dB chasm).",
+      "root_cause": "Proximity mud + aggressive baked de-esser/notch in raw mix stems.",
+      "trade_off_cost": "Law #3: boosting >5 dB on vocal raises noise/fizz & ear fatigue.",
+      "minimum_move": "Zero-phase mud carve (H -1.5@260, D -1.6@270, UMI -2.0@300) + restrained broad recovery bell (H +1.6@4.9k, D +1.8@4.9k, UMI +3.0@5.2k) + silk shelf 11.5 kHz (+1.5..+1.8 dB; Beat +1.2 dB, 68 Hz +0.9 dB, 290 Hz -1.2 dB).",
+      "verification": "No hiss rise in gaps; smoother 2-12 kHz presence & punchy low-end."
+    },
+    {
+      "id": "DC-07",
+      "symptom": "Split sibilance peaks: H=7172 Hz, D=7406-7805 Hz, UMI=3492 Hz (8.8% harsh frames) + upper air hiss.",
+      "root_cause": "Different vocalist articulation + UMI's exposed 3.5 kHz edge next to baked 5 kHz notch.",
+      "trade_off_cost": "Law #5: over-de-essing causes lisp or blurs VN -t/-ch/-s (v1 p85-6 triggered 66-82%!).",
+      "minimum_move": "Auto-calibrated p96+0.0 dB split-band dynamic de-essers: H 5.6-8.8k (<=2.8 dB), D 5.8-9.2k (<=2.8 dB), UMI dual 3.1-4.2k (<=2.5 dB) + 6.8-10k (<=2.4 dB).",
+      "verification": "0.5 < max_gr_db <= 2.8 dB AND active_pct_of_vocal < 20% on every vocalist (R-PROD-23)."
+    },
+    {
+      "id": "DC-08",
+      "symptom": "Raw lead LRA 3.0-5.5 LU & active dyn 12-16 dB (UMI already crest 8.0 dB).",
+      "root_cause": "Natural phrase variance; fast attack (<3 ms) breaks VN nga/nang tones.",
+      "trade_off_cost": "Law #5: heavy compression flattens emotion.",
+      "minimum_move": "Slow optical RMS levelers (0% tanh): H/D ratio 1.65, att 18 ms, rel 165 ms, max 1.5 dB; UMI ratio 1.45, max 0.9 dB.",
+      "verification": "Consistent lead intimacy with intact transient attack & tone contours."
+    },
+    {
+      "id": "DC-09",
+      "symptom": "BACK/AD stems carry 9-23 ms Haas stereo delay (corr ~0.01); FEEL 1 dark (r999 9.3 kHz).",
+      "root_cause": "Printed stereo doubler FX risking mono comb-filtering mud.",
+      "trade_off_cost": "Law #6 & #7: excessive wet reverb blurs VN -p/-t/-c/-ch codas.",
+      "minimum_move": "BACK/AD Abbey Road filter (HPF 240 Hz, LPF 8.8-9.5 kHz), BACK Side -0.8 dB; FEEL air lift +1.8 dB @9.5 kHz; real Conner steel plate IR send (32 ms pre-delay, 340-6200 Hz, ~4.5% base / 7% hook).",
+      "verification": "Mono collapse loss ~-0.25..-0.29 dB, crisp codas, cohesive 3D front-back depth."
+    },
+    {
+      "id": "DC-10",
+      "symptom": "EXT at -10.19 LUFS / -0.53 dBTP fails Opus-160 (+0.352 dBTP, 401 clips) & PSR (6.69 dB).",
+      "root_cause": "Insufficient true-peak headroom against MDCT intersample overshoot & broadband glue pumping.",
+      "trade_off_cost": "Law #1: lower TP ceiling & higher PSR cap max LUFS (~-11.5 to -11.6 LUFS honest knee).",
+      "minimum_move": "SSL-style 110 Hz SC-HPF VCA bus glue (<=0.9 dB) + DC-zeroed 4x lookahead TP limiter: Master A -13.0/-1.60 dBTP, Master B -11.5/-1.62 dBTP (<=2 passes).",
+      "verification": "8/8 STRICT PASS: AAC-256 & Opus-160 <= -0.80 dBTP (0 clips), PSR_min >= 7.5 dB, near_clip 0.000%."
+    }
+  ]
+}
