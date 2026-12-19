@@ -134,14 +134,18 @@
     activeDeck = deck === "old" ? "old" : "new";
     deckOld.classList.toggle("is-active", activeDeck === "old");
     deckNew.classList.toggle("is-active", activeDeck === "new");
+    deckOld.setAttribute("aria-pressed", String(activeDeck === "old"));
+    deckNew.setAttribute("aria-pressed", String(activeDeck === "new"));
     btnSwitchOld.classList.toggle("is-active", activeDeck === "old");
     btnSwitchNew.classList.toggle("is-active", activeDeck === "new");
+    btnSwitchOld.setAttribute("aria-pressed", String(activeDeck === "old"));
+    btnSwitchNew.setAttribute("aria-pressed", String(activeDeck === "new"));
     stateOld.textContent = activeDeck === "old" ? "Đang nghe" : "Dự bị";
     stateNew.textContent = activeDeck === "new" ? "Đang nghe" : "Dự bị";
     stateOld.classList.toggle("is-on", activeDeck === "old");
     stateNew.classList.toggle("is-on", activeDeck === "new");
     topActivePill.dataset.deck = activeDeck;
-    topActiveText.textContent = activeDeck === "old" ? "Đang chọn: Bản cũ (A)" : "Đang chọn: Bản mới (B)";
+    topActiveText.textContent = activeDeck === "old" ? "Bản cũ (A)" : "Bản mới (B)";
     applyGains(false);
     drawWaveforms();
   }
@@ -251,18 +255,18 @@
       peaksData ? peaksData.old : null,
       prog,
       activeDeck === "old",
-      "#b45309",
-      "rgba(180, 83, 9, 0.42)",
-      "rgba(168, 162, 158, 0.45)"
+      "#9a3412",
+      "rgba(154, 52, 18, 0.42)",
+      "rgba(161, 161, 170, 0.45)"
     );
     drawSingleWave(
       canvasNew,
       peaksData ? peaksData.new : null,
       prog,
       activeDeck === "new",
-      "#059669",
-      "rgba(5, 150, 105, 0.42)",
-      "rgba(168, 162, 158, 0.45)"
+      "#047857",
+      "rgba(4, 120, 87, 0.42)",
+      "rgba(161, 161, 170, 0.45)"
     );
   }
 
@@ -350,9 +354,10 @@
   btnMatch.addEventListener("click", () => {
     equalLoudness = !equalLoudness;
     btnMatch.classList.toggle("is-on", equalLoudness);
+    btnMatch.setAttribute("aria-pressed", String(equalLoudness));
     loudnessNote.textContent = equalLoudness
-      ? `Chế độ đồng độ lớn: A được hạ ${trimOldDb.toFixed(2)} dB khớp B`
-      : "Chế độ mức gốc: A (−10.19 LUFS) vs B (−11.82 LUFS)";
+      ? `Đồng độ lớn: Deck A hạ ${trimOldDb.toFixed(2)} dB khớp B`
+      : "Mức gốc: A (−10.19 LUFS) vs B (−11.82 LUFS)";
     applyGains(false);
   });
 
@@ -360,6 +365,7 @@
     ensureWebAudio();
     monoMode = !monoMode;
     btnMono.classList.toggle("is-on", monoMode);
+    btnMono.setAttribute("aria-pressed", String(monoMode));
     applyRouting();
   });
 
@@ -404,7 +410,7 @@
       duration = d.duration_s || duration;
       trimOldDb = d.equal_loudness_trim_old_db ?? trimOldDb;
       totTimeEl.textContent = fmtTime(duration);
-      loudnessNote.textContent = `Chế độ đồng độ lớn: A được hạ ${trimOldDb.toFixed(2)} dB khớp B`;
+      loudnessNote.textContent = `Đồng độ lớn: Deck A hạ ${trimOldDb.toFixed(2)} dB khớp B`;
       buildSectionsUI();
       drawWaveforms();
     })

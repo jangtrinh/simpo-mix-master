@@ -3,112 +3,121 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SIMPO — Mix & Mastering Showcase (Studio v2.2)</title>
-  <meta name="description" content="So sánh trực tiếp bản cũ và bản mới (Studio v2.2) của SIMPO từ 16 raw stems 48 kHz / 24-bit theo phương pháp First-Principles WF-003." />
+  <title>SIMPO — Mix &amp; Mastering Showcase (Studio v2.2)</title>
+  <meta name="description" content="So sánh song song bản cũ và bản mới (Studio v2.2) của SIMPO từ 16 raw stems 48 kHz / 24-bit kèm link tải full package WAV/MP3/AAC." />
+  <meta property="og:title" content="SIMPO — Mix &amp; Mastering Showcase (Studio v2.2)" />
+  <meta property="og:description" content="Dual-deck A/B đồng độ lớn, giải phẫu 16 raw stems, quy trình First-Principles WF-003 và tải full package 48 kHz / 24-bit." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jangtrinh.github.io/simpo-mix-master/" />
+  <meta property="og:image" content="https://jangtrinh.github.io/simpo-mix-master/data/charts/codecs-light.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23047857'/%3E%3Crect x='7' y='13' width='4' height='12' rx='2' fill='%23fff'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23fff'/%3E%3Crect x='21' y='11' width='4' height='14' rx='2' fill='%23fff'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top">
-        <span class="brand-dot"></span>
+        <svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M5 10v4M10 6v12M15 9v6M20 11v2" />
+        </svg>
         <span>SIMPO</span>
-        <span class="brand-tag">Studio v2.2</span>
       </a>
-      <nav class="nav" aria-label="Điều hướng">
+      <nav class="nav" aria-label="Điều hướng chính">
         <a href="#compare">Nghe A/B</a>
+        <a href="#download">Tải về</a>
         <a href="#production">Final Production</a>
         <a href="#approach">Approach</a>
         <a href="#solutions">Vấn đề &amp; Giải pháp</a>
         <a href="#philosophy">Triết lý</a>
       </nav>
-      <div class="active-pill" id="topActivePill" data-deck="new">
-        <span class="pulse"></span>
-        <span id="topActiveText">Đang chọn: Bản mới (B)</span>
+      <div class="active-pill" id="topActivePill" data-deck="new" role="status" aria-live="polite">
+        <span class="pulse" aria-hidden="true"></span>
+        <span id="topActiveText">Bản mới (B)</span>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">First-Principles Mix &amp; Mastering · WF-003 · 16 Raw Stems</div>
         <h1>SIMPO — Mix &amp; Mastering</h1>
         <p class="hero-sub">
-          Tái cấu trúc từ 16 track gốc 48 kHz / 24-bit theo vòng lặp 7 bước First-Principles,
-          đối chứng đồng độ lớn song song với bản master cũ.
+          Tái cấu trúc từ 16 track gốc 48 kHz / 24-bit theo vòng lặp First-Principles WF-003,
+          đối chứng đồng độ lớn song song với bản master cũ và phát hành trọn bộ lossless.
         </p>
-        <div class="meta-strip">
-          <div class="meta-item"><span class="meta-k">Nguồn</span><span class="meta-v">16 Raw Stems (PCM_24)</span></div>
-          <div class="meta-item"><span class="meta-k">Sample Rate</span><span class="meta-v">48 kHz Stereo</span></div>
-          <div class="meta-item"><span class="meta-k">Tempo / Key</span><span class="meta-v">95.7 BPM · B♭ minor</span></div>
-          <div class="meta-item"><span class="meta-k">Thời lượng</span><span class="meta-v">03:13.9</span></div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/SIMPO-Studio-v2.2-Full-Package.zip" download>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            <span>Tải Full Package (169 MB)</span>
+          </a>
+          <a class="btn-secondary" href="#compare">Nghe so sánh A/B</a>
         </div>
+        <dl class="meta-strip">
+          <div class="meta-item"><dt>Nguồn</dt><dd>16 Raw Stems (PCM_24)</dd></div>
+          <div class="meta-item"><dt>Sample Rate</dt><dd>48 kHz Stereo</dd></div>
+          <div class="meta-item"><dt>Tempo / Key</dt><dd>95.7 BPM · Bb minor</dd></div>
+          <div class="meta-item"><dt>Thời lượng</dt><dd>03:13.9</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Dual Synchronized Players -->
     <section id="compare" class="section player-section">
       <div class="container">
         <div class="section-head">
-          <div>
+          <div class="head-copy">
             <h2>Nghe đối chứng song song</h2>
-            <p>Hai deck phát đồng bộ tuyệt đối — chuyển qua lại tức thì không gián đoạn tại đúng mili-giây.</p>
+            <p>Hai deck chạy đồng bộ mili-giây, chuyển A/B mượt 25 ms không gián đoạn tại đúng thời điểm.</p>
           </div>
-          <div class="ab-status" id="loudnessNote">Chế độ đồng độ lớn: A được hạ −1.63 dB khớp B</div>
+          <p class="ab-status" id="loudnessNote" aria-live="polite">Đồng độ lớn: Deck A hạ −1.63 dB khớp B</p>
         </div>
 
         <div class="players-grid">
-          <!-- Deck A: Old Master -->
-          <article class="deck-card deck-old" id="deckOld" data-deck="old" tabindex="0" role="button" aria-label="Chọn nghe Bản cũ">
+          <article class="deck-card deck-old" id="deckOld" data-deck="old" role="button" tabindex="0" aria-pressed="false" aria-label="Chọn nghe Bản cũ External Master">
             <div class="deck-top">
-              <div>
-                <div class="deck-badge old-badge">DECK A · BẢN CŨ</div>
+              <div class="deck-id">
+                <span class="deck-badge old-badge">Deck A · Bản cũ</span>
                 <h3>External Master</h3>
-                <p class="deck-file">SIMP PO_MST_250722 · MP3 320k từ WAV 48k/24b</p>
+                <p class="deck-file">SIMP PO_MST_250722 · MP3 320k</p>
               </div>
-              <div class="deck-state" id="stateOld">Dự bị</div>
+              <span class="deck-state" id="stateOld">Dự bị</span>
             </div>
-            <div class="wave-wrap" id="waveWrapOld" aria-label="Sóng âm Bản cũ">
-              <canvas id="canvasOld"></canvas>
+            <div class="wave-wrap" id="waveWrapOld">
+              <canvas id="canvasOld" aria-hidden="true"></canvas>
             </div>
-            <div class="deck-stats">
-              <div><span>LUFS</span><strong>−10.19</strong></div>
-              <div><span>WAV TP</span><strong>−0.53 dBTP</strong></div>
-              <div><span>Opus-160</span><strong class="txt-old">+0.35 (401c)</strong></div>
-              <div><span>PSR Min</span><strong>6.69 dB</strong></div>
-              <div><span>&lt;150 Hz r</span><strong>0.9650</strong></div>
-            </div>
+            <dl class="deck-stats">
+              <div><dt>LUFS</dt><dd>−10.19</dd></div>
+              <div><dt>WAV TP</dt><dd>−0.53</dd></div>
+              <div><dt>Opus-160</dt><dd class="txt-old">+0.35 (401c)</dd></div>
+              <div><dt>PSR Min</dt><dd>6.69 dB</dd></div>
+              <div><dt>&lt;150 Hz r</dt><dd>0.9650</dd></div>
+            </dl>
           </article>
 
-          <!-- Deck B: New Master -->
-          <article class="deck-card deck-new is-active" id="deckNew" data-deck="new" tabindex="0" role="button" aria-label="Chọn nghe Bản mới Studio v2.2">
+          <article class="deck-card deck-new is-active" id="deckNew" data-deck="new" role="button" tabindex="0" aria-pressed="true" aria-label="Chọn nghe Bản mới Studio v2.2 Master B">
             <div class="deck-top">
-              <div>
-                <div class="deck-badge new-badge">DECK B · BẢN MỚI ★</div>
+              <div class="deck-id">
+                <span class="deck-badge new-badge">Deck B · Bản mới (Đề xuất)</span>
                 <h3>Studio v2.2 Master B</h3>
-                <p class="deck-file">16-Stem Mix &amp; Master · MP3 320k từ WAV 48k/24b</p>
+                <p class="deck-file">16-Stem Mix &amp; Master · MP3 320k</p>
               </div>
-              <div class="deck-state is-on" id="stateNew">Đang nghe</div>
+              <span class="deck-state is-on" id="stateNew">Đang nghe</span>
             </div>
-            <div class="wave-wrap" id="waveWrapNew" aria-label="Sóng âm Bản mới">
-              <canvas id="canvasNew"></canvas>
+            <div class="wave-wrap" id="waveWrapNew">
+              <canvas id="canvasNew" aria-hidden="true"></canvas>
             </div>
-            <div class="deck-stats">
-              <div><span>LUFS</span><strong>−11.82</strong></div>
-              <div><span>WAV TP</span><strong class="txt-new">−1.62 dBTP</strong></div>
-              <div><span>Opus-160</span><strong class="txt-new">−1.01 (0c)</strong></div>
-              <div><span>PSR Min</span><strong class="txt-new">7.76 dB</strong></div>
-              <div><span>&lt;150 Hz r</span><strong class="txt-new">0.9990</strong></div>
-            </div>
+            <dl class="deck-stats">
+              <div><dt>LUFS</dt><dd>−11.82</dd></div>
+              <div><dt>WAV TP</dt><dd class="txt-new">−1.62</dd></div>
+              <div><dt>Opus-160</dt><dd class="txt-new">−1.01 (0c)</dd></div>
+              <div><dt>PSR Min</dt><dd class="txt-new">7.76 dB</dd></div>
+              <div><dt>&lt;150 Hz r</dt><dd class="txt-new">0.9990</dd></div>
+            </dl>
           </article>
         </div>
 
-        <!-- Unified Transport -->
         <div class="transport-bar">
           <div class="transport-left">
             <button class="btn-play" id="btnPlay" type="button" aria-label="Phát hoặc tạm dừng">
@@ -116,75 +125,141 @@
               <svg id="iconPause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" hidden aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
               <span id="playLabel">Phát</span>
             </button>
-            <div class="time-readout">
-              <span id="curTime">00:00.0</span>
-              <span class="time-sep">/</span>
-              <span id="totTime">03:13.9</span>
-            </div>
+            <span class="time-readout" aria-live="off">
+              <span id="curTime">00:00.0</span><span class="time-sep">/</span><span id="totTime">03:13.9</span>
+            </span>
           </div>
 
           <div class="ab-switch" role="group" aria-label="Chuyển đổi A/B">
-            <button type="button" class="ab-btn" id="btnSwitchOld" data-deck="old">A · Bản cũ</button>
-            <button type="button" class="ab-btn is-active" id="btnSwitchNew" data-deck="new">B · Bản mới</button>
+            <button type="button" class="ab-btn" id="btnSwitchOld" data-deck="old" aria-pressed="false">A · Bản cũ</button>
+            <button type="button" class="ab-btn is-active" id="btnSwitchNew" data-deck="new" aria-pressed="true">B · Bản mới</button>
           </div>
 
           <div class="transport-right">
-            <button type="button" class="toggle-chip is-on" id="btnMatch" title="Khớp âm lượng công bằng theo ISO 226">
-              <span class="chip-dot"></span>Đồng độ lớn
+            <button type="button" class="toggle-chip is-on" id="btnMatch" aria-pressed="true">
+              <span class="chip-dot" aria-hidden="true"></span>Đồng độ lớn
             </button>
-            <button type="button" class="toggle-chip" id="btnMono" title="Gập mono kiểm tra độ sạch sub/pha">
-              <span class="chip-dot"></span>Mono
+            <button type="button" class="toggle-chip" id="btnMono" aria-pressed="false">
+              <span class="chip-dot" aria-hidden="true"></span>Mono
             </button>
-            <label class="vol-wrap" aria-label="Âm lượng">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg>
-              <input type="range" id="volSlider" min="0" max="1" step="0.01" value="0.9" />
-            </label>
+            <div class="vol-wrap">
+              <label for="volSlider" class="sr-only">Âm lượng phát</label>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg>
+              <input type="range" id="volSlider" min="0" max="1" step="0.01" value="0.9" aria-label="Âm lượng" />
+            </div>
           </div>
         </div>
 
-        <!-- Section Jump Pills -->
-        <div class="sections-bar" id="sectionsBar" aria-label="Nhảy nhanh tới phân đoạn"></div>
+        <div class="sections-bar" id="sectionsBar" role="group" aria-label="Nhảy nhanh tới phân đoạn"></div>
         <p class="kbd-hint">
           Phím tắt: <kbd>Space</kbd> Phát/Dừng · <kbd>Tab</kbd> hoặc <kbd>S</kbd> Đảo A/B · <kbd>A</kbd> Bản cũ · <kbd>B</kbd> Bản mới · <kbd>M</kbd> Mono · <kbd>←</kbd>/<kbd>→</kbd> Tua ±5s
         </p>
 
-        <!-- Hidden real HTML5 audio decks (same-origin, locked in sync) -->
         <audio id="audioOld" src="audio/simpo-old-master.mp3" preload="auto"></audio>
         <audio id="audioNew" src="audio/simpo-new-master.mp3" preload="auto"></audio>
       </div>
     </section>
 
-    <!-- Final Production -->
-    <section id="production" class="section section-alt">
+    <section id="download" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="kicker">Final Production</div>
-            <h2>Kết quả đo kiểm định lượng</h2>
-            <p>Đo độc lập bằng ITU-R BS.1770-4, 4x Polyphase True Peak, encode thật qua ffmpeg AAC-256 / Opus-160 / MP3-320.</p>
+          <div class="head-copy">
+            <h2>Tải Full Package (Release v2.2.0)</h2>
+            <p>Lưu trữ trực tiếp trên GitHub Releases với mã kiểm tra SHA-256 đầy đủ — không qua trung gian, tải tốc độ cao.</p>
+          </div>
+          <a class="text-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/tag/v2.2.0" target="_blank" rel="noopener noreferrer">
+            <span>Xem trang Release</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="dl-featured">
+          <div class="dl-featured-copy">
+            <span class="dl-pill">Trọn bộ khuyên dùng · ZIP · 169 MB</span>
+            <h3>SIMPO-Studio-v2.2-Full-Package.zip</h3>
+            <p>Bao gồm Master B WAV 48k/24b, Master A Dynamic WAV 48k/24b, Pre-Master Mix WAV, MP3 320 kbps, AAC-256 M4A, báo cáo telemetry JSON, 4 biểu đồ Retina và CHECKSUMS_SHA256.txt.</p>
+          </div>
+          <a class="btn-primary dl-cta" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/SIMPO-Studio-v2.2-Full-Package.zip" download>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            <span>Tải Full Package</span>
+          </a>
+        </div>
+
+        <ul class="dl-list">
+          <li class="dl-row">
+            <div class="dl-info">
+              <strong>Master B — Commercial (48 kHz / 24-bit WAV)</strong>
+              <span>−11.82 LUFS · −1.62 dBTP · Opus-160 0 clip · 53 MB</span>
+            </div>
+            <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/02_SIMPO_MasterB_Commercial_48k24b.wav" download>Tải WAV</a>
+          </li>
+          <li class="dl-row">
+            <div class="dl-info">
+              <strong>Master A — Dynamic Stream (48 kHz / 24-bit WAV)</strong>
+              <span>−13.05 LUFS · −1.60 dBTP · PSR 8.54 dB · 53 MB</span>
+            </div>
+            <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/01_SIMPO_MasterA_DynamicStream_48k24b.wav" download>Tải WAV</a>
+          </li>
+          <li class="dl-row">
+            <div class="dl-info">
+              <strong>Master B — MP3 320 kbps &amp; AAC-256 M4A</strong>
+              <span>Nghe nhanh di động &amp; kiểm thử codec · 7.4 MB / 6.1 MB</span>
+            </div>
+            <div class="dl-actions-inline">
+              <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/02_SIMPO_MasterB_Commercial_320kbps.mp3" download>MP3</a>
+              <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/02_SIMPO_MasterB_Commercial_AAC256.m4a" download>M4A</a>
+            </div>
+          </li>
+          <li class="dl-row">
+            <div class="dl-info">
+              <strong>Equal-Loudness A/B Pack (4 WAV −18.40 LUFS)</strong>
+              <span>Raw Unity, External Master, Master B và Master A cân bằng sẵn · ZIP 203 MB</span>
+            </div>
+            <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/SIMPO-Studio-v2.2-AB-EqualLoudness-Pack.zip" download>Tải A/B Pack</a>
+          </li>
+          <li class="dl-row">
+            <div class="dl-info">
+              <strong>Telemetry Report &amp; SHA-256 Checksums</strong>
+              <span>Toàn bộ thông số đo kiểm, 10 Decision Cards và hash toàn vẹn file</span>
+            </div>
+            <div class="dl-actions-inline">
+              <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/simpo_master_report.json" download>JSON</a>
+              <a class="dl-link" href="https://github.com/jangtrinh/simpo-mix-master/releases/download/v2.2.0/CHECKSUMS_SHA256.txt" download>SHA-256</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="production" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-copy">
+            <h2>Final Production &amp; kiểm định</h2>
+            <p>Đo độc lập bằng ITU-R BS.1770-4, 4x Polyphase True Peak và nén thử thật qua ffmpeg AAC-256 / Opus-160 / MP3-320.</p>
           </div>
         </div>
 
         <div class="kpi-grid">
           <div class="kpi-card">
-            <div class="kpi-label">Opus-160 / AAC-256 Clips</div>
-            <div class="kpi-value txt-new">0 clips</div>
-            <div class="kpi-foot">−1.01 dBTP / −1.32 dBTP (Bản cũ: +0.35, 401 clips)</div>
+            <p class="kpi-label">Opus-160 / AAC-256 Clips</p>
+            <p class="kpi-value txt-new">0 clips</p>
+            <p class="kpi-foot">−1.01 / −1.32 dBTP (cũ: +0.35, 401 clips)</p>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">PSR Min (Độ nảy 3s)</div>
-            <div class="kpi-value">7.76 dB</div>
-            <div class="kpi-foot">Vượt ngưỡng R-PROD-08 ≥ 7.5 dB (Bản cũ: 6.69 dB)</div>
+            <p class="kpi-label">PSR Min (Độ nảy 3s)</p>
+            <p class="kpi-value">7.76 dB</p>
+            <p class="kpi-foot">Vượt ngưỡng R-PROD-08 ≥ 7.5 dB</p>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">Đồng pha Sub &lt;150 Hz</div>
-            <div class="kpi-value">0.9990</div>
-            <div class="kpi-foot">&lt;110 Hz = 1.0000 · Loa kéo mất bass: 0.000 dB</div>
+            <p class="kpi-label">Đồng pha Sub &lt;150 Hz</p>
+            <p class="kpi-value">0.9990</p>
+            <p class="kpi-foot">&lt;110 Hz = 1.0000 · Loa kéo mất bass: 0.000 dB</p>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">Near-Clip (&gt;84% FS) &amp; DC</div>
-            <div class="kpi-value">0.000%</div>
-            <div class="kpi-foot">|DC| = 3.5×10⁻¹⁸ · WAV 4x TP −1.62 dBTP</div>
+            <p class="kpi-label">Near-Clip (&gt;84% FS) &amp; DC</p>
+            <p class="kpi-value">0.000%</p>
+            <p class="kpi-foot">|DC| = 3.5×10⁻¹⁸ · WAV 4x TP −1.62 dBTP</p>
           </div>
         </div>
 
@@ -197,7 +272,7 @@
                   <th>Tiêu chuẩn</th>
                   <th>Raw Unity</th>
                   <th>Bản cũ (External)</th>
-                  <th class="col-new">Bản mới (Studio v2.2 ★)</th>
+                  <th class="col-new">Bản mới (Studio v2.2)</th>
                 </tr>
               </thead>
               <tbody>
@@ -205,156 +280,150 @@
                 <tr><td>WAV 4x True Peak</td><td>≤ −1.50 dBTP</td><td class="num">−1.26</td><td class="num"><span class="pill-fail">−0.53</span></td><td class="num col-new"><span class="pill-pass">−1.62 PASS</span></td></tr>
                 <tr><td>AAC-256 Round-Trip</td><td>≤ −0.50 dBTP</td><td class="num">−1.39</td><td class="num"><span class="pill-fail">−0.12</span></td><td class="num col-new"><span class="pill-pass">−1.32 PASS</span></td></tr>
                 <tr><td>Opus-160 (YouTube)</td><td>≤ −0.50 / 0 clip</td><td class="num">−1.12</td><td class="num"><span class="pill-fail">+0.35 (401c)</span></td><td class="num col-new"><span class="pill-pass">−1.01 (0c) PASS</span></td></tr>
-                <tr><td>MP3-320 Round-Trip</td><td>An toàn &lt; 0 dBFS</td><td class="num">−1.25</td><td class="num">−0.34</td><td class="num col-new"><strong>−1.40</strong></td></tr>
+                <tr><td>MP3-320 Round-Trip</td><td>&lt; 0 dBFS</td><td class="num">−1.25</td><td class="num">−0.34</td><td class="num col-new"><strong>−1.40</strong></td></tr>
                 <tr><td>PSR Min (Active 3s)</td><td>≥ 7.50 dB</td><td class="num">8.92</td><td class="num"><span class="pill-fail">6.69</span></td><td class="num col-new"><span class="pill-pass">7.76 PASS</span></td></tr>
                 <tr><td>Near-Clip (&gt;84% FS)</td><td>≤ 0.65%</td><td class="num">0.000%</td><td class="num"><span class="pill-fail">1.048%</span></td><td class="num col-new"><span class="pill-pass">0.000% PASS</span></td></tr>
                 <tr><td>Sub Mono &lt;150 Hz r</td><td>≥ 0.995</td><td class="num">0.9775</td><td class="num"><span class="pill-fail">0.9650</span></td><td class="num col-new"><span class="pill-pass">0.9990 PASS</span></td></tr>
-                <tr><td>Loa kéo &lt;120 Hz loss</td><td>0.00 dB lý tưởng</td><td class="num">−0.031 dB</td><td class="num">−0.051 dB</td><td class="num col-new"><strong>−0.000 dB</strong></td></tr>
-                <tr><td>Mud (250–500 Hz) / Air (9–20 kHz)</td><td>Gọn &amp; thoáng</td><td class="num">14.5% / 0.21%</td><td class="num">17.3% / 0.24%</td><td class="num col-new"><strong>16.2% / 0.41%</strong></td></tr>
+                <tr><td>Loa kéo &lt;120 Hz loss</td><td>0.00 dB</td><td class="num">−0.031 dB</td><td class="num">−0.051 dB</td><td class="num col-new"><strong>−0.000 dB</strong></td></tr>
+                <tr><td>Mud (250–500) / Air (9–20 kHz)</td><td>Gọn &amp; thoáng</td><td class="num">14.5% / 0.21%</td><td class="num">17.3% / 0.24%</td><td class="num col-new"><strong>16.2% / 0.41%</strong></td></tr>
                 <tr><td>Loa điện thoại Mono (HPF 250 Hz)</td><td>Suy hao thấp</td><td class="num">−6.62 dB</td><td class="num">−5.80 dB</td><td class="num col-new"><strong>−5.32 dB</strong></td></tr>
                 <tr class="row-total"><td>Tổng cổng kỹ thuật</td><td>8 cổng cứng</td><td class="num">—</td><td class="num">1 / 8</td><td class="num col-new"><strong class="txt-new">7 / 8*</strong></td></tr>
               </tbody>
             </table>
           </div>
           <p class="table-note">
-            *Toàn bộ thân bài 12–164s đạt 0 dip pha &lt;0.90; bộ lọc đo Butterworth 150 Hz chỉ bắt nhẹ năng lượng hợp âm pad 160–200 Hz ở 10 giây yên tĩnh không kick (t=0–12s và 164–172s) — chủ động giữ độ rộng ấm của hợp âm thay vì ép mono lên 220 Hz.
+            *Thân bài 12–164s đạt 0 dip pha &lt;0.90; bộ lọc đo Butterworth 150 Hz bắt nhẹ năng lượng hợp âm pad 160–200 Hz ở 10 giây yên tĩnh không kick (t=0–12s và 164–172s) — giữ độ rộng ấm của hợp âm thay vì ép mono lên 220 Hz.
           </p>
         </div>
 
         <div class="charts-stack">
           <figure class="chart-card">
-            <img src="data/charts/codecs-light.png" alt="So sánh đỉnh thực tế sau khi nén Codec và cân bằng vocal các phân đoạn" loading="lazy" />
-            <figcaption><strong>Codec Headroom &amp; Vocal Pocket.</strong> Đỉnh thực tế sau khi nén AAC-256, Opus-160, MP3-320 cùng cân bằng Lead Vocal − Beat sau khi ride clip-gain (đặc biệt V3_D +1.3 dB).</figcaption>
+            <img src="data/charts/codecs-light.png" width="2430" height="774" alt="So sánh đỉnh thực tế sau khi nén Codec và cân bằng vocal các phân đoạn" loading="lazy" onerror="this.alt='Biểu đồ tạm không tải được';" />
+            <figcaption><strong>Codec Headroom &amp; Vocal Pocket.</strong> Đỉnh thực tế sau nén AAC-256, Opus-160, MP3-320 cùng cân bằng Lead Vocal − Beat sau ride clip-gain (V3_D +1.3 dB).</figcaption>
           </figure>
           <figure class="chart-card">
-            <img src="data/charts/dynamics-light.png" alt="Biểu đồ độ thoáng động PSR và đồng pha Sub dưới 150 Hz" loading="lazy" />
-            <figcaption><strong>Độ thoáng động &amp; Mono-Sub.</strong> PSR của bản mới giữ ổn định trên sàn 7.5 dB xuyên suốt bài; dải &lt;150 Hz khóa pha thẳng tắp ở 0.9990 so với độ trượt của bản cũ.</figcaption>
+            <img src="data/charts/dynamics-light.png" width="2430" height="792" alt="Biểu đồ độ thoáng động PSR và đồng pha Sub dưới 150 Hz" loading="lazy" onerror="this.alt='Biểu đồ tạm không tải được';" />
+            <figcaption><strong>Độ thoáng động &amp; Mono-Sub.</strong> PSR bản mới giữ ổn định trên sàn 7.5 dB; dải &lt;150 Hz khóa pha ở 0.9990 xuyên suốt thân bài.</figcaption>
           </figure>
           <figure class="chart-card">
-            <img src="data/charts/spectrum-light.png" alt="Phổ tần đồng độ lớn và Transfer Function so với Raw Unity Sum" loading="lazy" />
-            <figcaption><strong>Cân bằng phổ &amp; Không gian.</strong> Phổ đồng độ lớn (−14 LUFS) và Transfer Function Mid/Side cho thấy phần gọt bùn 250–350 Hz, bù hố 4.8–6.3 kHz và dải air 11.5 kHz tự nhiên.</figcaption>
+            <img src="data/charts/spectrum-light.png" width="2430" height="792" alt="Phổ tần đồng độ lớn và Transfer Function so với Raw Unity Sum" loading="lazy" onerror="this.alt='Biểu đồ tạm không tải được';" />
+            <figcaption><strong>Cân bằng phổ &amp; Không gian.</strong> Phổ đồng độ lớn (−14 LUFS) và Transfer Function Mid/Side cho thấy phần gọt bùn 250–350 Hz, bù hố 4.8–6.3 kHz và dải air 11.5 kHz.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Approach -->
-    <section id="approach" class="section">
+    <section id="approach" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="kicker">Approach · WF-003</div>
-            <h2>Vòng lặp suy luận 7 bước từ nguyên lý gốc</h2>
-            <p>Không áp preset máy móc. Mỗi nút vặn đều bắt nguồn từ số liệu đo thực tế trên từng stem và được khóa bằng Decision Card 5 phần.</p>
+          <div class="head-copy">
+            <h2>Approach — Vòng lặp First-Principles (WF-003)</h2>
+            <p>Không áp preset máy móc. Mỗi thao tác EQ, nén, reverb hay limiting đều bắt nguồn từ số liệu đo thực tế và được khóa bằng Decision Card 5 phần.</p>
           </div>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card"><span class="step-n">01</span><h4>Listen &amp; Intent</h4><p>Xác định thể loại Melodic Rap × R&amp;B, 3 giọng hát (H, UMI, D) và mục tiêu phát hành đa nền tảng.</p></div>
-          <div class="step-card"><span class="step-n">02</span><h4>Measure Baseline</h4><p>Giải phẫu đủ 16 stem 48 kHz/24-bit: LUFS, crest, tương quan L/R, DC, dải sibilance và độ rộng Haas.</p></div>
-          <div class="step-card"><span class="step-n">03</span><h4>Diagnose Root Cause</h4><p>Truy tìm nguyên nhân vật lý thay vì triệu chứng: hố 4.8–6.3 kHz in sẵn, Beat che Mid, V3_D chìm, DC lệch pha.</p></div>
-          <div class="step-card"><span class="step-n">04</span><h4>Name Trade-Off</h4><p>Gọi tên cái giá phải trả theo 8 Luật Đánh đổi trước khi đụng EQ, de-esser, reverb hay limiter.</p></div>
-          <div class="step-card"><span class="step-n">05</span><h4>Minimum Move</h4><p>Can thiệp nhỏ nhất, đảo ngược được: clip-gain trước nén, trừ trước cộng, zero-phase và 0% tanh trên vocal.</p></div>
-          <div class="step-card"><span class="step-n">06</span><h4>Equal-Loudness A/B</h4><p>Khóa độ lớn đồng mức (±0.03 LU) để loại bỏ hoàn toàn thiên kiến “to hơn = hay hơn” của ISO 226.</p></div>
-          <div class="step-card"><span class="step-n">07</span><h4>Translate &amp; Verify</h4><p>Kiểm tra codec thật (AAC-256, Opus-160, MP3-320), gập mono, loa kéo &lt;120 Hz và loa điện thoại HPF 250 Hz.</p></div>
-        </div>
+        <ol class="steps-grid">
+          <li class="step-card"><h3>Listen &amp; Intent</h3><p>Xác định Melodic Rap × R&amp;B, 3 giọng hát (H, UMI, D) và mục tiêu streaming đa nền tảng.</p></li>
+          <li class="step-card"><h3>Measure Baseline</h3><p>Giải phẫu 16 stem 48k/24b: LUFS, crest, tương quan L/R, DC, dải sibilance và độ rộng Haas.</p></li>
+          <li class="step-card"><h3>Diagnose Root</h3><p>Tìm nguyên nhân vật lý: hố 4.8–6.3 kHz in sẵn, Beat che Mid, V3_D chìm và DC lệch pha.</p></li>
+          <li class="step-card"><h3>Trade-Off Law</h3><p>Gọi tên cái giá phải trả theo 8 Luật Đánh đổi trước khi xoay bất kỳ núm nào.</p></li>
+          <li class="step-card"><h3>Minimum Move</h3><p>Can thiệp nhỏ nhất, đảo ngược được: clip-gain trước nén, trừ trước cộng, 0% tanh trên vocal.</p></li>
+          <li class="step-card"><h3>Equal-Loudness</h3><p>Khóa độ lớn đồng mức để loại bỏ thiên kiến “to hơn = hay hơn” của ISO 226.</p></li>
+          <li class="step-card"><h3>Translate</h3><p>Kiểm định codec thật (AAC-256, Opus-160, MP3-320), mono, loa kéo và loa điện thoại.</p></li>
+        </ol>
 
         <figure class="chart-card stems-figure">
-          <img src="data/charts/stems-light.png" alt="Bản đồ năng lượng 16 raw stems SIMPO theo thời gian" loading="lazy" />
-          <figcaption><strong>Bản đồ cấu trúc 16 Raw Stems.</strong> Intro (0–14s) → V1 H &amp; Back D (14–65s) → Chorus 1 H (65–79.5s) → V2 UMI (79.5–104s) → V3 D (104–132.3s) → Bridge H+D2 (132.3–145.3s) → Outro UMI + FEEL 1/2/3/FX (145.3–194s).</figcaption>
+          <img src="data/charts/stems-light.png" width="2430" height="828" alt="Bản đồ năng lượng 16 raw stems SIMPO theo thời gian" loading="lazy" onerror="this.alt='Biểu đồ tạm không tải được';" />
+          <figcaption><strong>Bản đồ năng lượng 16 Raw Stems.</strong> Intro (0–14s) → V1 H &amp; Back D (14–65s) → Chorus 1 H (65–79.5s) → V2 UMI (79.5–104s) → V3 D (104–132.3s) → Bridge H+D2 (132.3–145.3s) → Outro UMI + FEEL 1/2/3/FX (145.3–194s).</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Problems & Solutions -->
-    <section id="solutions" class="section section-alt">
+    <section id="solutions" class="section">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="kicker">Forensics → DSP</div>
-            <h2>6 vấn đề cốt lõi &amp; giải pháp kỹ thuật</h2>
-            <p>Toàn bộ 10 Decision Cards (DC-01..DC-10) được rút gọn thành 6 mắt xích tác động lớn nhất tới chất lượng nghe thực tế.</p>
+          <div class="head-copy">
+            <h2>6 vấn đề cốt lõi &amp; giải pháp DSP</h2>
+            <p>Tổng hợp từ 10 Decision Cards (DC-01..DC-10) xử lý trực tiếp trên từng stem trước khi vào master bus.</p>
           </div>
         </div>
 
         <div class="ps-grid">
           <article class="ps-card">
-            <div class="ps-tag">DC-05 · Cân bằng</div>
+            <span class="ps-tag">DC-05 · Cân bằng</span>
             <h3>V3_D &amp; V1_Punch bị beat lấn</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> Đoạn Verse 3 của D có tỷ lệ MV−Beat rơi xuống <code>−8.36 dB</code> (beat phình lên −17.7 dBFS), chìm hơn hẳn V1_H (−6.0 dB) và V2_UMI (−5.9 dB).</p>
+            <p class="ps-row"><strong>Vấn đề:</strong> Đoạn Verse 3 của D tụt tỷ lệ MV−Beat xuống <code>−8.36 dB</code> (beat lên −17.7 dBFS), chìm hơn V1_H (−6.0 dB) và V2_UMI (−5.9 dB).</p>
             <p class="ps-row"><strong>Giải pháp:</strong> Ride clip-gain trong suốt (<code>D1 +2.8 dB</code>, <code>D2 +1.2 dB</code>, <code>H1 +0.9 dB</code>, <code>V1_Punch +1.0 dB</code>, <code>Ch1 −0.9 dB</code>, <code>UMI +0.7 dB</code>) thay vì nén gắt.</p>
-            <div class="ps-result">Kết quả: Pocket 3 verse hội tụ trong 0.7 dB (−6.4 đến −7.1 dB).</div>
+            <p class="ps-result">Kết quả: Pocket 3 verse hội tụ trong 0.7 dB (−6.4 đến −7.1 dB).</p>
           </article>
 
           <article class="ps-card">
-            <div class="ps-tag">DC-06 · Tần số</div>
+            <span class="ps-tag">DC-06 · Tần số</span>
             <h3>Hố 4.8–6.3 kHz in sẵn trong vocal</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> <code>MV UMI</code> sụp sâu <code>−27 dB</code> giữa 3.5 kHz và 5.1 kHz, <code>FEEL 1</code> sụp <code>−24 dB</code>, còn H và D hụt 7–12 dB gây cảm giác hốc tiếng ở dải hiện diện.</p>
+            <p class="ps-row"><strong>Vấn đề:</strong> <code>MV UMI</code> sụp <code>−27 dB</code> giữa 3.5 và 5.1 kHz, <code>FEEL 1</code> sụp <code>−24 dB</code>, H và D hụt 7–12 dB gây hốc tiếng ở dải hiện diện.</p>
             <p class="ps-row"><strong>Giải pháp:</strong> Gọt bùn 260–300 Hz (−1.5..−2.0 dB), bù nhẹ zero-phase (<code>UMI +3.0 dB @ 5.2 kHz</code>, <code>H/D +1.6..+1.8</code>), mở shelf mượt 11.5 kHz (+1.2..+1.8 dB).</p>
-            <div class="ps-result">Kết quả: Air 9–20 kHz tăng 0.24% → 0.41%, tiếng mở tự nhiên không cần Apollo.</div>
+            <p class="ps-result">Kết quả: Air 9–20 kHz tăng 0.24% → 0.41%, tiếng mở tự nhiên.</p>
           </article>
 
           <article class="ps-card">
-            <div class="ps-tag">DC-07 · Sibilance</div>
-            <h3>Đỉnh chói &amp; phụ âm xì tách biệt từng ca sĩ</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> H xì tại <code>7.2 kHz</code>, D tại <code>7.4–7.8 kHz</code>, còn UMI lộ đỉnh gắt <code>3.5 kHz</code> (8.8% frame) ngay cạnh hố 5 kHz — một de-esser chung sẽ xử lý sai cả 3 người.</p>
-            <p class="ps-row"><strong>Giải pháp:</strong> Split-band dynamic de-esser tự hiệu chuẩn ngưỡng <code>p96 + 0.0 dB</code> riêng từng giọng (H 5.6–8.8k, D 5.8–9.2k, UMI 2 vùng 3.1–4.2k &amp; 6.8–10k).</p>
-            <div class="ps-result">Kết quả: H 17.1%, D 16.6%, UMI_3k5 13.7% active; trần mềm ≤ 2.8 dB.</div>
+            <span class="ps-tag">DC-07 · Sibilance</span>
+            <h3>Đỉnh chói tách biệt từng ca sĩ</h3>
+            <p class="ps-row"><strong>Vấn đề:</strong> H xì tại <code>7.2 kHz</code>, D tại <code>7.4–7.8 kHz</code>, UMI lộ đỉnh gắt <code>3.5 kHz</code> (8.8% frame) sát hố 5 kHz nên một de-esser chung xử lý sai cả 3 giọng.</p>
+            <p class="ps-row"><strong>Giải pháp:</strong> Split-band dynamic de-esser tự hiệu chuẩn ngưỡng <code>p96 + 0.0 dB</code> riêng từng ca sĩ (H 5.6–8.8k, D 5.8–9.2k, UMI 3.1–4.2k &amp; 6.8–10k).</p>
+            <p class="ps-result">Kết quả: H 17.1%, D 16.6%, UMI_3k5 13.7% active; trần mềm ≤ 2.8 dB.</p>
           </article>
 
           <article class="ps-card">
-            <div class="ps-tag">DC-02 / DC-03 / DC-09 · Không gian</div>
-            <h3>Beat che Mid &amp; doubles Haas dễ lọc lược</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> Beat tranh trực tiếp dải 750–3400 Hz với lead; các track <code>BACK/AD</code> có độ trễ Haas <code>9–23 ms</code> (<code>corr ~0.01</code>) gây đục khi gập mono.</p>
-            <p class="ps-row"><strong>Giải pháp:</strong> Unmask Mid-only động trên beat theo lead (750–3400 Hz −2.0 dB, 220–420 Hz −1.2 dB); lọc Abbey Road 240 Hz–8.8 kHz cho <code>BACK/AD</code>; nở Side &gt;350 Hz ở Chorus (1.14–1.15x) và gửi plate thật <code>conner_studio_plate_48k.wav</code> (pre-delay 32 ms).</p>
-            <div class="ps-result">Kết quả: Giọng thoát rõ ngay trên loa điện thoại (−5.32 dB), Chorus nở 3D.</div>
+            <span class="ps-tag">DC-02 / DC-03 / DC-09 · Không gian</span>
+            <h3>Beat che Mid &amp; doubles Haas</h3>
+            <p class="ps-row"><strong>Vấn đề:</strong> Beat tranh trực tiếp dải 750–3400 Hz với lead; các track <code>BACK/AD</code> có trễ Haas <code>9–23 ms</code> (<code>corr ~0.01</code>) gây đục khi gập mono.</p>
+            <p class="ps-row"><strong>Giải pháp:</strong> Unmask Mid-only động trên beat theo lead (750–3400 Hz −2.0 dB, 220–420 Hz −1.2 dB); lọc Abbey Road 240 Hz–8.8 kHz cho <code>BACK/AD</code>; nở Side &gt;350 Hz ở Chorus và gửi plate thật 32 ms.</p>
+            <p class="ps-result">Kết quả: Thoát giọng rõ trên loa điện thoại (−5.32 dB), Chorus nở 3D.</p>
           </article>
 
           <article class="ps-card">
-            <div class="ps-tag">DC-04 / DC-08 · Động học</div>
-            <h3>Limiter ép chung beat + vocal gây rè IMD</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> Khi đỉnh kick/sub đâm thẳng vào limiter cùng lúc với vocal, toàn bộ bài bị nén theo kick — tụt bass, phình mud và đẩy near-clip lên 1.048%.</p>
-            <p class="ps-row"><strong>Giải pháp:</strong> Tách Pre-Sum Beat Bus (8x soft-knee tamer <code>max 0.99 dB</code> trên 0.10% mẫu + 4x TP limiter <code>max 1.51 dB</code>) trước khi cộng vocal 100% tuyến tính; thêm VCA Glue có sidechain HPF 110 Hz kiểu SSL.</p>
-            <div class="ps-result">Kết quả: 0% tanh trên vocal, 0 tầng GR ẩn, PSR Min 7.76 dB, near-clip 0.000%.</div>
+            <span class="ps-tag">DC-04 / DC-08 · Động học</span>
+            <h3>Limiter ép chung beat + vocal</h3>
+            <p class="ps-row"><strong>Vấn đề:</strong> Đỉnh kick/sub đâm vào limiter cùng lúc với vocal làm cả bài nén theo kick — tụt bass, phình mud và near-clip 1.048%.</p>
+            <p class="ps-row"><strong>Giải pháp:</strong> Tách Pre-Sum Beat Bus (8x soft-knee tamer <code>max 0.99 dB</code> trên 0.10% mẫu + 4x TP limiter <code>max 1.51 dB</code>) trước khi cộng vocal tuyến tính; VCA Glue SC-HPF 110 Hz kiểu SSL.</p>
+            <p class="ps-result">Kết quả: 0% tanh trên vocal, 0 tầng GR ẩn, PSR Min 7.76 dB.</p>
           </article>
 
           <article class="ps-card">
-            <div class="ps-tag">DC-01 / DC-10 · Sub &amp; Codec</div>
-            <h3>Lệch pha dải trầm &amp; vỡ đỉnh khi lên YouTube</h3>
-            <p class="ps-row"><strong>Vấn đề:</strong> Beat mang DC offset <code>+5.96e-5</code> và stereo lọt xuống dưới 150 Hz; trần WAV sát 0 dB khiến Opus-160 vượt 0 dBFS tới <code>401</code> mẫu.</p>
-            <p class="ps-row"><strong>Giải pháp:</strong> HPF zero-phase 25 Hz + wide-skirt FFT mono-sub <code>148–178 Hz</code> (skirt cosine 30 Hz chống pre-ringing) + triệt DC tuyệt đối + 4x lookahead TP limiter trần <code>−1.62 dBTP</code>.</p>
-            <div class="ps-result">Kết quả: &lt;150 Hz r = 0.9990, |DC| = 3.5e-18, Opus-160 −1.01 dBTP (0 clips).</div>
+            <span class="ps-tag">DC-01 / DC-10 · Sub &amp; Codec</span>
+            <h3>Lệch pha sub &amp; vỡ đỉnh YouTube</h3>
+            <p class="ps-row"><strong>Vấn đề:</strong> Beat mang DC offset <code>+5.96e-5</code> và stereo lọt dưới 150 Hz; trần WAV sát 0 dB khiến Opus-160 clip <code>401</code> mẫu.</p>
+            <p class="ps-row"><strong>Giải pháp:</strong> HPF zero-phase 25 Hz + wide-skirt FFT mono-sub <code>148–178 Hz</code> (cosine skirt 30 Hz chống pre-ringing) + triệt DC + 4x lookahead TP limiter trần <code>−1.62 dBTP</code>.</p>
+            <p class="ps-result">Kết quả: &lt;150 Hz r = 0.9990, |DC| = 3.5e-18, Opus-160 −1.01 dBTP (0c).</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Working Philosophy -->
-    <section id="philosophy" class="section">
+    <section id="philosophy" class="section section-alt">
       <div class="container">
         <div class="quote-block">
-          <div class="kicker">Triết lý làm việc</div>
           <blockquote>“Bảng thông số chỉ là thư viện; <span>Cây Đánh đổi</span> mới là kỹ sư.”</blockquote>
-          <p>Không có một công thức EQ hay compressor nào đúng cho mọi bài nhạc. Chất lượng phòng thu đến từ việc hiểu đúng cơ chế vật lý, gọi tên cái giá phải trả của mỗi núm vặn, và can thiệp tối thiểu để giữ nguyên linh hồn bản thu.</p>
+          <p>Không có công thức EQ hay compressor nào đúng cho mọi bản thu. Chất lượng phòng thu đến từ hiểu cơ chế vật lý, gọi tên cái giá phải trả của từng thao tác, và can thiệp tối thiểu để giữ nguyên linh hồn bài nhạc.</p>
         </div>
 
-        <h3 class="sub-h3">8 Luật Đánh đổi cốt lõi</h3>
+        <h2 class="sub-h2">8 Luật Đánh đổi cốt lõi</h2>
         <div class="laws-grid">
-          <div class="law-card"><span>01</span><h4>Loudness ↔ Dynamics</h4><p>Đẩy to đổi lấy PSR/PLR thấp. Giữ sàn ≥ 7.5 dB thay vì ép bẹp transient.</p></div>
-          <div class="law-card"><span>02</span><h4>Saturation ↔ Purity</h4><p>Méo hài giúp nổi đỉnh trống nhưng sinh IMD. Tuyệt đối 0% tanh trên vocal.</p></div>
-          <div class="law-card"><span>03</span><h4>EQ Boost ↔ Fatigue</h4><p>Tăng sáng dễ mỏi tai và lộ hiss. Gọt trừ 250–400 Hz trước khi nâng presence.</p></div>
-          <div class="law-card"><span>04</span><h4>Linear ↔ Min-Phase</h4><p>Skirt linear hẹp gây pre-ringing. Mono-sub luôn dùng cosine skirt ≥ 25 Hz.</p></div>
-          <div class="law-card"><span>05</span><h4>Comp Speed ↔ Tone</h4><p>Attack &lt; 3 ms bóp gãy dấu tiếng Việt (ngã/nặng). Ưu tiên clip-gain &amp; opto chậm.</p></div>
-          <div class="law-card"><span>06</span><h4>Width ↔ Mono Survival</h4><p>Rộng 3D không được phép đánh đổi dải trầm. Khóa mono dưới 148 Hz.</p></div>
-          <div class="law-card"><span>07</span><h4>Reverb ↔ Clarity</h4><p>Vang dày làm nhòe phụ âm cuối (-p/-t/-c/-ch). Pre-delay 32 ms + lọc 340–6.2 kHz.</p></div>
-          <div class="law-card"><span>08</span><h4>Cleanup ↔ Integrity</h4><p>Xử lý khử ồn quá tay ăn cụt âm gốc. Giữ nguyên tính trung thực của stem thu.</p></div>
+          <div class="law-card"><h3>Loudness ↔ Dynamics</h3><p>Đẩy to đổi lấy PSR/PLR thấp. Giữ sàn ≥ 7.5 dB thay vì ép bẹp transient.</p></div>
+          <div class="law-card"><h3>Saturation ↔ Purity</h3><p>Méo hài nổi đỉnh trống nhưng sinh IMD. Giữ 0% tanh trên vocal.</p></div>
+          <div class="law-card"><h3>EQ Boost ↔ Fatigue</h3><p>Tăng sáng dễ mỏi tai và lộ hiss. Gọt trừ 250–400 Hz trước khi nâng presence.</p></div>
+          <div class="law-card"><h3>Linear ↔ Min-Phase</h3><p>Skirt linear hẹp gây pre-ringing. Mono-sub luôn dùng cosine skirt ≥ 25 Hz.</p></div>
+          <div class="law-card"><h3>Comp Speed ↔ Tone</h3><p>Attack &lt; 3 ms bóp gãy dấu tiếng Việt. Ưu tiên clip-gain &amp; opto chậm.</p></div>
+          <div class="law-card"><h3>Width ↔ Mono</h3><p>Rộng 3D không đánh đổi dải trầm. Khóa mono dưới 148 Hz.</p></div>
+          <div class="law-card"><h3>Reverb ↔ Clarity</h3><p>Vang dày làm nhòe phụ âm cuối (-p/-t/-c/-ch). Pre-delay 32 ms + lọc 340–6.2k.</p></div>
+          <div class="law-card"><h3>Cleanup ↔ Integrity</h3><p>Khử ồn quá tay ăn cụt âm gốc. Bảo toàn độ trung thực của stem thu.</p></div>
         </div>
 
         <div class="pillars-bar">
           <div class="pillar"><strong>0% Hidden GR</strong><span>Mọi tầng nén, de-ess, clip và limit đều ghi telemetry minh bạch.</span></div>
-          <div class="pillar"><strong>Equal-Loudness Truth</strong><span>Mọi phán xét A/B đều khóa đồng độ lớn trước khi so sánh.</span></div>
+          <div class="pillar"><strong>Equal-Loudness Truth</strong><span>Mọi đánh giá A/B đều khóa đồng độ lớn trước khi so sánh.</span></div>
           <div class="pillar"><strong>Codec-First QA</strong><span>Kiểm định thật sau nén AAC-256, Opus-160 và MP3-320.</span></div>
-          <div class="pillar"><strong>Reversible DSP</strong><span>Toàn bộ quy trình bằng code Python float64 tái lập chính xác 100%.</span></div>
+          <div class="pillar"><strong>Reversible DSP</strong><span>Toàn bộ pipeline bằng code Python float64 tái lập 100%.</span></div>
         </div>
       </div>
     </section>
@@ -362,8 +431,11 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div><strong>SIMPO · Studio v2.2</strong> — Mix &amp; Mastering Comparison (48 kHz / 24-bit WAV → 320 kbps MP3 cho web).</div>
-      <div>Built with First-Principles DSP · WF-003</div>
+      <p><strong>SIMPO · Studio v2.2</strong> — 48 kHz / 24-bit WAV masters → 320 kbps MP3 cho web comparator.</p>
+      <a class="text-link" href="https://github.com/jangtrinh/simpo-mix-master" target="_blank" rel="noopener noreferrer">
+        <span>GitHub Repository</span>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
     </div>
   </footer>
 
